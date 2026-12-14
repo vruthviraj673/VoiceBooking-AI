@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoiceBooking AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">VoiceBooking<span> AI</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#restaurants">Restaurants</a>
+      <a href="#hotels">Hotels</a>
+      <a href="#booking">My Booking</a>
+    </nav>
+    <button class="login-btn" onclick="showLogin()">Login</button>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="tagline">SMART TRAVEL. SMART DINING.</p>
+      <h1>Find your perfect<br>place with your <span>Voice.</span></h1>
+      <p>Discover restaurants, hotels and rooms with a simple voice command.</p>
+
+      <div class="search-box">
+        <input id="searchInput"
+          type="text"
+          placeholder="Search restaurants, hotels or locations...">
+        <button onclick="searchPlaces()">Search</button>
+      </div>
+
+      <div class="voice-area">
+        <button id="voiceBtn" onclick="startVoiceSearch()">
+          🎙 Start Voice Search
+        </button>
+        <p id="voiceStatus">Speak naturally to search</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div>🎤<h3>Voice Search</h3><p>Speak to find places</p></div>
+    <div>🍽️<h3>Restaurants</h3><p>Discover dining places</p></div>
+    <div>🏨<h3>Hotels</h3><p>Find available rooms</p></div>
+    <div>📅<h3>Easy Booking</h3><p>Simple booking process</p></div>
+  </section>
+
+  <section class="section" id="restaurants">
+    <h2>Explore Restaurants</h2>
+    <p>Discover places to enjoy your food.</p>
+    <div class="cards" id="restaurantList"></div>
+  </section>
+
+  <section class="section" id="hotels">
+    <h2>Explore Hotels</h2>
+    <p>Find comfortable places to stay.</p>
+    <div class="cards" id="hotelList"></div>
+  </section>
+
+  <section class="booking-section" id="booking">
+    <h2>Your Booking</h2>
+    <div id="bookingDetails">
+      <p>No bookings yet. Select a restaurant or hotel to begin.</p>
+    </div>
+  </section>
+
+  <footer>
+    <h2>VoiceBooking AI</h2>
+    <p>Discover. Speak. Book.</p>
+    <p>© 2026 VoiceBooking AI</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
